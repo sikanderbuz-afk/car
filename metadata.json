@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Velocita - Premium Video Auto Classifieds",
+  "description": "A high-end automotive marketplace featuring curated monthly drops and AI-powered video listings. Experience cars in motion.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
